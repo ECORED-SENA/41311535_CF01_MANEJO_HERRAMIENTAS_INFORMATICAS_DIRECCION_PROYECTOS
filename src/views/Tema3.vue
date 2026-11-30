@@ -148,7 +148,7 @@
       //- Inicio Tema3.3
       .row
         #t_3_3.titulo-segundo.color-acento-contenido(data-aos="fade-right")
-          h2 3.3 Primavera, <i>Sinnaps</i> y otras herramientas
+          h2 3.3 Primavera, Sinnaps y otras herramientas
       p(data-aos="fade-left") Además de Microsoft Project, existen diversas soluciones para la gestión de proyectos. Cada una responde a necesidades particulares y ofrece niveles diferentes de especialización, colaboración y complejidad, como se presenta a continuación:
       //- Pestanas horizontales
       .container.tarjeta.tarjeta--blanca.p-4.p-md-5(data-aos="fade-right")
@@ -161,7 +161,7 @@
                 .col-md-6.mb-4.mb-md-0
                   figure
                     img(src='@/assets/curso/temas/t3/tarjeta02_1.png')
-            .py-3.py-md-4(titulo="<i>Sinnaps</i>")
+            .py-3.py-md-4(titulo="Sinnaps")
               .row.align-items-center
                 .col-md-6
                   h4 Sinnaps
